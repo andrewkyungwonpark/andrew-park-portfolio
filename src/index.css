@@ -8,8 +8,8 @@
   --text-faint: #6a6a74;
   --accent: #7dd3fc;
   --accent-2: #a78bfa;
-  --mono: 'JetBrains Mono', ui-monospace, monospace;
-  --sans: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+  --sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
 }
 
 * {
@@ -215,7 +215,7 @@ section {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 48px;
-  align-items: center;
+  align-items: start;
 }
 
 .project__title {
@@ -246,7 +246,7 @@ section {
 }
 
 .project__bullets li::before {
-  content: '→';
+  content: "→";
   position: absolute;
   left: 0;
   color: var(--accent);
@@ -257,6 +257,13 @@ section {
   flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 24px;
+}
+
+.project__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 
 .tag {
@@ -402,7 +409,7 @@ section {
 }
 
 .experience__bullets li::before {
-  content: '—';
+  content: "—";
   position: absolute;
   left: 0;
   color: var(--text-faint);
@@ -488,4 +495,12 @@ section {
   .experience__meta {
     align-items: flex-start;
   }
+}
+
+/* Project 162-0 GIF */
+.project__demo {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  display: block;
 }

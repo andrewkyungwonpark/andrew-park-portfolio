@@ -1,93 +1,141 @@
 export const modes = {
   frontend: {
-    key: 'frontend',
-    label: 'Frontend',
-    title: 'Frontend Engineer',
+    key: "frontend",
+    label: "Frontend",
+    title: "Frontend Engineer",
     tagline:
-      'I build React, Next.js, and TypeScript applications — turning ambiguous requirements into production-ready products with a strong point of view on component architecture and polished UX.',
+      "I build React, Next.js, and TypeScript applications — turning ambiguous requirements into production-ready products with a strong point of view on component architecture and polished UX.",
     summary:
-      'Frontend Engineer with 4+ years of experience building React, Next.js, and TypeScript applications from ambiguous requirements into production-ready products. Strong point of view on component architecture, server/client boundaries, REST API integration, performance, and polished UX for information-dense web screens.',
-    resumeFile: '/resumes/andrew-park-frontend-resume.pdf',
-    resumeLabel: 'Frontend Resume',
+      "Frontend Engineer with 4+ years of experience building React, Next.js, and TypeScript applications from ambiguous requirements into production-ready products. Strong point of view on component architecture, server/client boundaries, REST API integration, performance, and polished UX for information-dense web screens.",
+    resumeFile: "/resumes/andrew-park-frontend-resume.pdf",
+    resumeLabel: "Frontend Resume",
     experienceBullets: [
-      'Built scalable frontend features in React, Next.js, and TypeScript for web properties serving 5M+ monthly users, improving maintainability and creating reusable patterns for future feature development.',
-      'Designed and shipped Sportle, a full-stack daily sports game — owning frontend architecture, API integration, testing strategy, CI/CD with GitHub Actions, and production deployment. Increased engagement ~30% and session duration ~25%.',
-      'Improved page load times ~35% through image optimization, metadata updates, and structured schema improvements, lifting Core Web Vitals and ad viewability across high-traffic pages.',
-      'Integrated REST and GraphQL data flows into Next.js applications, shaping frontend data contracts with backend systems.',
-      'Implemented polished loading, default, and empty states to improve perceived performance and reduce friction across high-traffic experiences.',
-      'Set up and maintained frontend delivery workflows with GitHub Actions for repeatable builds and safer deployments.',
+      "Built scalable frontend features in React, Next.js, and TypeScript for web properties serving 5M+ monthly users, improving maintainability and creating reusable patterns for future feature development.",
+      "Designed and shipped Sportle, a full-stack daily sports game — owning frontend architecture, API integration, testing strategy, CI/CD with GitHub Actions, and production deployment. Increased engagement ~30% and session duration ~25%.",
+      "Improved page load times ~35% through image optimization, metadata updates, and structured schema improvements, lifting Core Web Vitals and ad viewability across high-traffic pages.",
+      "Integrated REST and GraphQL data flows into Next.js applications, shaping frontend data contracts with backend systems.",
+      "Implemented polished loading, default, and empty states to improve perceived performance and reduce friction across high-traffic experiences.",
+      "Set up and maintained frontend delivery workflows with GitHub Actions for repeatable builds and safer deployments.",
     ],
     skills: [
-      { category: 'Frontend Architecture', items: ['React', 'Next.js', 'TypeScript', 'Server/client rendering', 'Component architecture', 'Design systems'] },
-      { category: 'Data & APIs', items: ['REST', 'GraphQL', 'Data contracts', 'Server state', 'Caching', 'Optimistic updates'] },
-      { category: 'UI & Accessibility', items: ['Responsive design', 'WCAG 2.1', 'Dashboards & tables', 'Empty/skeleton states'] },
-      { category: 'Tooling & Quality', items: ['GitHub Actions', 'CI/CD', 'Testing strategy', 'Code review'] },
-      { category: 'Performance & Analytics', items: ['Core Web Vitals', 'SEO', 'Asset optimization', 'Google Analytics', 'GTM'] },
+      {
+        category: "Frontend Architecture",
+        items: [
+          "React",
+          "Next.js",
+          "TypeScript",
+          "Server/client rendering",
+          "Component architecture",
+          "Design systems",
+        ],
+      },
+      {
+        category: "Data & APIs",
+        items: [
+          "REST",
+          "GraphQL",
+          "Data contracts",
+          "Server state",
+          "Caching",
+          "Optimistic updates",
+        ],
+      },
+      {
+        category: "UI & Accessibility",
+        items: [
+          "Responsive design",
+          "WCAG 2.1",
+          "Dashboards & tables",
+          "Empty/skeleton states",
+        ],
+      },
+      {
+        category: "Tooling & Quality",
+        items: ["GitHub Actions", "CI/CD", "Testing strategy", "Code review"],
+      },
+      {
+        category: "Performance & Analytics",
+        items: [
+          "Core Web Vitals",
+          "SEO",
+          "Asset optimization",
+          "Google Analytics",
+          "GTM",
+        ],
+      },
     ],
   },
   fullstack: {
-    key: 'fullstack',
-    label: 'Full-Stack',
-    title: 'Software Engineer',
+    key: "fullstack",
+    label: "Full-Stack",
+    title: "Software Engineer",
     tagline:
-      'I design and ship high-impact web applications end to end — translating ambiguous business requirements into scalable, production-ready solutions with React, TypeScript, and Node.js.',
+      "I design and ship high-impact web applications end to end — translating ambiguous business requirements into scalable, production-ready solutions with React, TypeScript, and Node.js.",
     summary:
-      'Software Engineer with 4+ years of experience designing and shipping high-impact web applications in fast-paced environments. Skilled at translating ambiguous business requirements into scalable, production-ready solutions using React, TypeScript, Node.js, and modern web architectures.',
-    resumeFile: '/resumes/andrew-park-software-engineer-resume.pdf',
-    resumeLabel: 'SWE Resume',
+      "Software Engineer with 4+ years of experience designing and shipping high-impact web applications in fast-paced environments. Skilled at translating ambiguous business requirements into scalable, production-ready solutions using React, TypeScript, Node.js, and modern web architectures.",
+    resumeFile: "/resumes/andrew-park-software-engineer-resume.pdf",
+    resumeLabel: "SWE Resume",
     experienceBullets: [
-      'Led development and optimization of high-traffic sports web pages and revenue-driving digital experiences serving ~5M+ monthly users, improving user engagement ~20% and lifting ad CTR and revenue performance.',
-      'Engineered scalable front-end features using React, TypeScript, and Next.js, focused on performance, reusability, and maintainable component architecture.',
-      'Designed and shipped Sportle, a full-stack interactive daily sports game inspired by Wordle — owning system architecture, API integration, performance, testing, and CI/CD via GitHub Actions. Increased engagement ~30% and session duration ~25%.',
-      'Drove technical execution of ad campaign and takeover infrastructure with revenue stakeholders, translating monetization requirements into production-ready implementations.',
-      'Enhanced site performance via image assets, SEO metadata, and structured schema markup — reducing page load times ~35% and improving Core Web Vitals.',
-      'Collaborated with designers and backend developers to transform UI/UX mockups into fully functional websites.',
+      "Led development and optimization of high-traffic sports web pages and revenue-driving digital experiences serving ~5M+ monthly users, improving user engagement ~20% and lifting ad CTR and revenue performance.",
+      "Engineered scalable front-end features using React, TypeScript, and Next.js, focused on performance, reusability, and maintainable component architecture.",
+      "Designed and shipped Sportle, a full-stack interactive daily sports game inspired by Wordle — owning system architecture, API integration, performance, testing, and CI/CD via GitHub Actions. Increased engagement ~30% and session duration ~25%.",
+      "Drove technical execution of ad campaign and takeover infrastructure with revenue stakeholders, translating monetization requirements into production-ready implementations.",
+      "Enhanced site performance via image assets, SEO metadata, and structured schema markup — reducing page load times ~35% and improving Core Web Vitals.",
+      "Collaborated with designers and backend developers to transform UI/UX mockups into fully functional websites.",
     ],
     skills: [
-      { category: 'Languages', items: ['JavaScript (ES6+)', 'TypeScript'] },
-      { category: 'Frontend', items: ['React', 'Next.js', 'Tailwind CSS'] },
-      { category: 'Backend', items: ['Node.js', 'REST APIs', 'GraphQL', 'WPGraphQL'] },
-      { category: 'Performance & Optimization', items: ['Core Web Vitals', 'SEO', 'Asset optimization', 'WCAG 2.1'] },
-      { category: 'Tools', items: ['Google Analytics', 'Tag Manager', 'Bash'] },
+      { category: "Languages", items: ["JavaScript (ES6+)", "TypeScript"] },
+      { category: "Frontend", items: ["React", "Next.js", "Tailwind CSS"] },
+      {
+        category: "Backend",
+        items: ["Node.js", "REST APIs", "GraphQL", "WPGraphQL"],
+      },
+      {
+        category: "Performance & Optimization",
+        items: ["Core Web Vitals", "SEO", "Asset optimization", "WCAG 2.1"],
+      },
+      { category: "Tools", items: ["Google Analytics", "Tag Manager", "Bash"] },
     ],
   },
-}
+};
 
 export const project = {
-  name: '162-0',
-  tag: 'Solo Project',
-  url: 'https://mlb-162.vercel.app/',
+  name: "162-0",
+  tag: "Solo Project",
+  url: "https://mlb-162.vercel.app/",
+  repoUrl: "https://github.com/andrewkyungwonpark/mlb-162",
   description:
-    'An interactive MLB drafting game — build an all-time roster from randomly generated franchises and decades, then simulate a full 162-game season.',
+    "An interactive MLB drafting game — build an all-time roster from randomly generated franchises and decades, then simulate a full 162-game season.",
   bullets: [
-    'Reusable component architecture with dynamic player filtering, roster management, drag-and-drop position assignment, and real-time lineup updates.',
-    'Optimized frontend performance through component memoization, lazy loading, and efficient state management for a responsive experience on desktop and mobile.',
-    'Deployed and maintained on Vercel with Git-based CI/CD, iterating on features and UI from user feedback.',
+    "Reusable component architecture with dynamic player filtering, roster management, drag-and-drop position assignment, and real-time lineup updates.",
+    "Optimized frontend performance through component memoization, lazy loading, and efficient state management for a responsive experience on desktop and mobile.",
+    "Deployed and maintained on Vercel with Git-based CI/CD, iterating on features and UI from user feedback.",
   ],
-  stack: ['React', 'TypeScript', 'Vercel', 'CI/CD'],
-}
+  stack: ["React", "TypeScript", "Vercel", "CI/CD"],
+};
 
 export const experienceMeta = {
-  company: 'ClutchPoints, Inc.',
-  role: 'Software Engineer — Front End',
-  location: 'Los Angeles, CA',
-  dates: 'Dec 2021 – Nov 2025',
-  url: 'https://clutchpoints.com',
-}
+  company: "ClutchPoints, Inc.",
+  role: "Software Engineer — Front End",
+  location: "Los Angeles, CA",
+  dates: "Dec 2021 – Nov 2025",
+  url: "https://clutchpoints.com",
+};
 
 export const education = [
   {
-    school: 'Cornell University',
-    detail: 'B.S., Industrial and Labor Relations',
+    school: "Cornell University",
+    detail: "B.S., Industrial and Labor Relations",
   },
   {
-    school: 'Learning Fuze',
-    detail: 'Front End Web Development Bootcamp — Jul 2020 to Oct 2020',
+    school: "Learning Fuze",
+    detail: "Front End Web Development Bootcamp — Jul 2020 to Oct 2020",
   },
-]
+];
 
 export const contact = {
-  name: 'Andrew Park',
-  email: 'parkkandrew@gmail.com',
-  location: 'Brea, CA',
-}
+  name: "Andrew Park",
+  email: "parkkandrew@gmail.com",
+  location: "Brea, CA",
+  linkedin: "https://www.linkedin.com/in/andrewkyungwonpark/",
+};
