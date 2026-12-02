@@ -99,20 +99,37 @@ export const modes = {
   },
 };
 
-export const project = {
-  name: "162-0",
-  tag: "Solo Project",
-  url: "https://mlb-162.vercel.app/",
-  repoUrl: "https://github.com/andrewkyungwonpark/mlb-162",
-  description:
-    "An interactive MLB drafting game — build an all-time roster from randomly generated franchises and decades, then simulate a full 162-game season.",
-  bullets: [
-    "Reusable component architecture with dynamic player filtering, roster management, drag-and-drop position assignment, and real-time lineup updates.",
-    "Optimized frontend performance through component memoization, lazy loading, and efficient state management for a responsive experience on desktop and mobile.",
-    "Deployed and maintained on Vercel with Git-based CI/CD, iterating on features and UI from user feedback.",
-  ],
-  stack: ["React", "TypeScript", "Vercel", "CI/CD"],
-};
+export const project = [
+  {
+    name: "The Congressional Almanac",
+    tag: "Solo Project",
+    url: "https://congressional-almanac.vercel.app/",
+    repoUrl: "https://github.com/andrewkyungwonpark/congressional-almanac",
+    description:
+      "An interactive infographic of the U.S. House and Senate: every seat in every Congress since 1789, color-coded by party, with profiles and committee assignments for each member.",
+    bullets: [
+      "Built a TypeScript data pipeline that turns 12,000+ historical legislator records into seat-by-seat snapshots of all 119 Congresses. It handles mid-term vacancies, party switches, multi-member at-large districts, and changes to when Congress convened.",
+      "Wrote a custom SVG hemicycle layout algorithm in React that spaces seats across concentric rows and groups each party into a contiguous wedge. Hover tooltips and profile popups show portraits, term history, and committee and subcommittee roles.",
+      "Added filters by state and committee that can be combined, and kept performance smooth by loading each Congress on demand, prefetching neighboring Congresses, memoizing the seat chart, and falling back from official portraits to Wikipedia images to initials.",
+      "Deployed on Vercel with a scripted data refresh that pulls the latest membership and committee assignments as Congress changes.",
+    ],
+    stack: ["React", "TypeScript", "Vercel", "CI/CD"],
+  },
+  {
+    name: "162-0",
+    tag: "Solo Project",
+    url: "https://mlb-162.vercel.app/",
+    repoUrl: "https://github.com/andrewkyungwonpark/mlb-162",
+    description:
+      "An interactive MLB drafting game — build an all-time roster from randomly generated franchises and decades, then simulate a full 162-game season.",
+    bullets: [
+      "Reusable component architecture with dynamic player filtering, roster management, drag-and-drop position assignment, and real-time lineup updates.",
+      "Optimized frontend performance through component memoization, lazy loading, and efficient state management for a responsive experience on desktop and mobile.",
+      "Deployed and maintained on Vercel with Git-based CI/CD, iterating on features and UI from user feedback.",
+    ],
+    stack: ["React", "TypeScript", "Vercel", "CI/CD"],
+  },
+];
 
 export const experienceMeta = {
   company: "ClutchPoints, Inc.",
